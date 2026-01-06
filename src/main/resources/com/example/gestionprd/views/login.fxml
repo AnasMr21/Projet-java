@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.gestionprd.controllers.LoginController"
+      spacing="20"
+      alignment="CENTER"
+      prefWidth="400"
+      prefHeight="450"
+      style="-fx-padding: 40; -fx-background-color: #f5f5f5;">
+
+    <Text text="Gestion des Produits"
+          style="-fx-font-size: 28; -fx-font-weight: bold; -fx-fill: #2c3e50;" />
+
+    <Text text="Connexion" style="-fx-font-size: 20; -fx-fill: #7f8c8d;" />
+
+    <VBox spacing="10" style="-fx-padding: 0 0 20 0;">
+        <Label text="Nom d'utilisateur:" />
+        <TextField fx:id="txtUsername"
+                   promptText="Entrez votre nom d'utilisateur"
+                   style="-fx-pref-width: 250;" />
+
+        <Label text="Mot de passe:" />
+        <PasswordField fx:id="txtPassword"
+                       promptText="Entrez votre mot de passe"
+                       style="-fx-pref-width: 250;" />
+    </VBox>
+
+    <Label fx:id="lblMessage"
+           visible="false"
+           wrapText="true"
+           maxWidth="250"
+           style="-fx-font-weight: bold;" />
+
+    <HBox spacing="15">
+        <Button fx:id="btnLogin"
+                text="Se connecter"
+                style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;"
+                prefWidth="120" />
+
+        <Button fx:id="btnRegister"
+                text="Créer un compte"
+                style="-fx-background-color: #95a5a6; -fx-text-fill: white;"
+                prefWidth="120" />
+    </HBox>
+
+    <Text text="admin / admin123 (par défaut)"
+          style="-fx-font-size: 11; -fx-fill: #95a5a6; -fx-font-style: italic;" />
+
+</VBox>

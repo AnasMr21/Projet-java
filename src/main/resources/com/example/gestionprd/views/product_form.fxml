@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.gestionprd.controllers.ProductFormController"
+      spacing="20" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Formulaire Produit" style="-fx-font-weight: bold;">
+        <font>
+            <Font size="20.0" />
+        </font>
+    </Label>
+
+    <VBox spacing="15" style="-fx-padding: 20; -fx-background-color: #f9f9f9; -fx-border-color: #ddd; -fx-border-radius: 5;">
+        <GridPane hgap="10" vgap="15">
+            <columnConstraints>
+                <ColumnConstraints halignment="RIGHT" prefWidth="100"/>
+                <ColumnConstraints halignment="LEFT" prefWidth="250"/>
+            </columnConstraints>
+
+            <Label text="Nom:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="nameField" promptText="Nom du produit" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Prix (€):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="priceField" promptText="Ex: 29.99" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Stock:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="stockField" promptText="Ex: 100" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <Label fx:id="messageLabel" style="-fx-font-size: 14;"/>
+
+        <HBox spacing="20" alignment="CENTER">
+            <Button text="Valider" onAction="#handleSubmit"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-pref-width: 100;"/>
+            <Button text="Annuler" onAction="#handleCancel"
+                    style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-pref-width: 100;"/>
+        </HBox>
+    </VBox>
+</VBox>

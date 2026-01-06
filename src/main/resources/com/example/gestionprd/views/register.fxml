@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.gestionprd.controllers.RegisterController"
+      spacing="15"
+      alignment="CENTER"
+      prefWidth="400"
+      prefHeight="500"
+      style="-fx-padding: 30;">
+
+    <Text text="Créer un compte"
+          style="-fx-font-size: 24; -fx-font-weight: bold;" />
+
+    <VBox spacing="8">
+        <Label text="Nom d'utilisateur:" />
+        <TextField fx:id="txtUsername"
+                   promptText="Choisissez un nom d'utilisateur"
+                   prefWidth="250" />
+
+        <Label text="Mot de passe:" />
+        <PasswordField fx:id="txtPassword"
+                       promptText="Choisissez un mot de passe"
+                       prefWidth="250" />
+
+        <Label text="Confirmer le mot de passe:" />
+        <PasswordField fx:id="txtConfirmPassword"
+                       promptText="Retapez votre mot de passe"
+                       prefWidth="250" />
+    </VBox>
+
+    <Label fx:id="lblMessage"
+           visible="false"
+           wrapText="true"
+           maxWidth="250"
+           style="-fx-font-weight: bold;" />
+
+    <HBox spacing="20">
+        <Button fx:id="btnRegister"
+                text="S'inscrire"
+                style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold;"
+                prefWidth="100" />
+
+        <Button fx:id="btnBack"
+                text="Retour"
+                style="-fx-background-color: #95a5a6; -fx-text-fill: white;"
+                prefWidth="100" />
+    </HBox>
+
+</VBox>
